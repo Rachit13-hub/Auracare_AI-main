@@ -1,0 +1,34 @@
+node_modules
+dist
+client/dist
+build
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Logs
+*.log
+server/*.log
+
+# Python cache
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+ml/inference/__pycache__/
+
+# Lock file duplicates
+"server/package-lock 2.json"
+"client/src/assets/skin-analysis-hero 2.png"
+
+# Word temp files
+~$*
+
+# Environment files — never commit real secrets
+.env
+.env.local
+.env.*.local
+server/.env
+ml/inference/.env
+
